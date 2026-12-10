@@ -1,0 +1,12 @@
+{
+  "name": "techsakhi",
+  "private": true,
+  "description": "TechSakhi — learning, mentorship, and community platform for GDG on Campus, VIT Bhopal.",
+  "scripts": {
+    "init": ".venv\\Scripts\\python.exe backend\\init_db.py",
+    "api": ".venv\\Scripts\\python.exe backend\\run.py",
+    "dev": "C:\\Program Files\\nodejs\\npm.cmd --prefix frontend run dev",
+    "build": "C:\\Program Files\\nodejs\\npm.cmd --prefix frontend run build",
+    "test": ".venv\\Scripts\\python.exe -m pytest"
+  }
+}
